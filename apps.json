@@ -19,6 +19,10 @@
     {
       "repo": "AccordCAN_App",
       "featured": true
+    },
+    {
+      "repo": "tv-calibrator",
+      "featured": true
     }
   ]
 }
